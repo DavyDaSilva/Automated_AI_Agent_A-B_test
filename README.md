@@ -16,6 +16,10 @@ O sistema:
 
 📌 (Aqui uma imagem do Pipeline Automatizado de Análise A/B)
 
+<p align="center">
+  <img src="img_ai_agent/WorkFlow_AI_agent.png" width="90%" />
+</p>
+
 
 ## ⚙️ Arquitetura
 
