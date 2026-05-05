@@ -40,6 +40,7 @@ Automatizar todo o fluxo:
 ---
 
 ## Dataset Utilizado
+* Dados da Airbnb
 
 | Variante | Pageviews  | Clicks    | Reservas  |
 | -------- | ---------- | --------- | --------- |
